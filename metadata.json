@@ -1,0 +1,6 @@
+{
+  "name": "Inventory for Hk — Housekeeping Store Weekly Inventory",
+  "description": "Fast weekly hotel housekeeping store stock checks and WhatsApp inventory reporting for The Venue Alharithia Hotel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
