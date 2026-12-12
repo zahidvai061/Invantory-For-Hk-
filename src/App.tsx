@@ -106,7 +106,7 @@ export default function App() {
   };
 
   const handleRestoreDefaults = () => {
-    setItems(createInitialMasterItems());
+    setItems(createInitialMasterItems(true));
   };
 
   const handleSaveToHistory = (payload: {

@@ -1,7 +1,7 @@
 import { createInitialMasterItems, DEFAULT_CATEGORIES } from '../data/masterItems';
 import { InventoryBackupPayload, InventoryItem, WeeklyReportEntry } from '../types/inventory';
 
-const ITEMS_STORAGE_KEY = 'hk_venue_alharithia_items_v1';
+const ITEMS_STORAGE_KEY = 'hk_venue_alharithia_items_v2';
 const HISTORY_STORAGE_KEY = 'hk_venue_alharithia_history_v1';
 
 export function loadInventoryItems(): InventoryItem[] {

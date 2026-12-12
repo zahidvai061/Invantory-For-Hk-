@@ -657,7 +657,7 @@ export const ManageItemsView: React.FC<ManageItemsViewProps> = ({
               Restore default master item list?
             </h3>
             <p className="mt-2 text-sm text-slate-600">
-              This resets the catalog back to the original 49 pre-loaded hotel housekeeping items with quantity 0. Your saved History reports will stay intact.
+              This resets the catalog back to the default 50 pre-loaded hotel housekeeping items with quantity 0. Your saved History reports will stay intact.
             </p>
             <div className="mt-6 flex items-center justify-end gap-2.5">
               <button
@@ -673,7 +673,7 @@ export const ManageItemsView: React.FC<ManageItemsViewProps> = ({
                   onRestoreDefaults();
                   setFeedbackBanner({
                     type: 'success',
-                    message: 'Restored default 49-item master list.',
+                    message: 'Restored default 50-item master list.',
                   });
                   setRestoreConfirmOpen(false);
                 }}
