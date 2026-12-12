@@ -43,7 +43,7 @@ export const Header: React.FC<HeaderProps> = ({
             </div>
           )}
           <span className="font-display font-bold text-base md:text-[17px] tracking-tight text-slate-900 whitespace-nowrap shrink-0">
-            Inventory for Hk
+            Invantory
           </span>
         </button>
 
